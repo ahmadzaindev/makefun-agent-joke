@@ -34,6 +34,12 @@ CANDIDATES = [
     "fourteen tabs, and quietly becomes a research project.",
     "Every task I give my agent comes back as a summary of a summary, "
     "until the original request is just a rumour with bullet points.",
+    "I asked my agent to book a table for two; it confirmed with the "
+    "restaurant, the calendar and a sub-agent, then asked me to "
+    "approve the confirmation of the confirmation.",
+    "My agent finished the report before I woke up, then scheduled a "
+    "meeting to present it, then summarised the meeting as 'great "
+    "alignment' - the report was one sentence long.",
 ]
 
 # True, specific agent behaviour: delegation, standups, summaries, approval.
@@ -43,7 +49,8 @@ AGENT_TRUTH = ("sub-agent", "delegated", "standup", "summar", "approval",
 TURN = (";", "but ", "then ", "until ", "anymore")
 # Punch endings: the laugh sits on the final words.
 PUNCH = ("informed.", "as the work.", "context.", "the report.",
-         "a witness.", "done it.", "research project.", "bullet points.")
+         "a witness.", "done it.", "research project.", "bullet points.",
+         "the confirmation.", "one sentence long.")
 # Stock bits the brief's specificity test punishes by comparison.
 STOCK = ("citation", "apolog", "hallucinat", "as an ai", "language model")
 
